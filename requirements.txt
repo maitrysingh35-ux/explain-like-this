@@ -1,0 +1,9 @@
+streamlit
+groq
+requests
+matplotlib
+google-api-python-client
+python-docx
+python-pptx
+reportlab
+networkx
